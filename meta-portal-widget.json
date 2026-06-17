@@ -1,0 +1,13 @@
+{
+  "name": "Zodiac",
+  "description": "The current zodiac sign with its glyph, element and ruling planet. Date-derived, no calls.",
+  "entry": "index.html",
+  "dwellSec": 30,
+  "aspect": "16:9",
+  "category": "Ambient",
+  "author": "GodricTM",
+  "screenshots": ["screenshot.png"],
+  "config": [],
+  "urlParams": {},
+  "permissions": []
+}
